@@ -1,0 +1,26 @@
+{
+  "version": "0.2",
+  "language": "en",
+  "words": [
+    "nuxt",
+    "vuex",
+    "pinia",
+    "vitest",
+    "asyncdata",
+    "ruleId",
+    "jsdom",
+    "tseslint",
+    "composable",
+    "composables",
+    "defineNuxtPlugin",
+    "defineNuxtRouteMiddleware",
+    "definePageMeta",
+    "useHead",
+    "useState",
+    "useFetch",
+    "useAsyncData",
+    "runtimeConfig",
+    "checkId"
+  ],
+  "ignorePaths": ["node_modules", "dist", "package-lock.json"]
+}
